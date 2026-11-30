@@ -1039,6 +1039,18 @@ export const achievementsData: Achievement[] = [
   },
   // ─── COMPETITIONS ──────────────────────────────────────────────────────────
   {
+    id: "competition-hackerrank-psit-techrush-quiz",
+    title: "TechRush - The Ultimate Tech Quiz",
+    issuer: "HackerRank Campus Crew PSIT",
+    category: "Competitions",
+    subCategory: "Tech Quizzes",
+    issueDate: "2026-11-29",
+    skills: ["HackerRank", "Technical Quizzes", "Computer Science", "Algorithms", "Problem Solving", "TechRush"],
+    description: "Awarded Certificate of Participation in recognition of active participation in TechRush - The Ultimate Tech Quiz, organized by HackerRank Campus Crew PSIT on 28-29 November 2026.",
+    image: "/certificates/hackerrank_psit_techrush_quiz.png",
+    place: "Participation"
+  },
+  {
     id: "competition-google-game-on-imagine-the-impossible",
     title: "Game On: Imagine the Impossible",
     issuer: "Google & Google Student Ambassador Program",
