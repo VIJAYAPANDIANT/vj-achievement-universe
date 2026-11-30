@@ -1039,6 +1039,18 @@ export const achievementsData: Achievement[] = [
   },
   // ─── COMPETITIONS ──────────────────────────────────────────────────────────
   {
+    id: "competition-google-game-on-imagine-the-impossible",
+    title: "Game On: Imagine the Impossible",
+    issuer: "Google & Google Student Ambassador Program",
+    category: "Competitions",
+    subCategory: "AI Challenges",
+    issueDate: "2026-11-28",
+    skills: ["Google Gemini", "Generative AI", "Game Concept Design", "Prompt Engineering", "Creative AI", "Nano Banana", "Google Student Ambassador Program"],
+    description: "Actively participated in the Product Trial organised under the Google Student Ambassador Program 2026, creating an original game concept using Gemini and bringing its world to life with Nano Banana.",
+    image: "/certificates/google_game_on_imagine_the_impossible.png",
+    place: "Participation"
+  },
+  {
     id: "competition-unstop-rankup-codesprint-overall",
     title: "CodeSprint",
     issuer: "RANKUP",
