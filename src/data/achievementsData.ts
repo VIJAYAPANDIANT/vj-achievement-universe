@@ -291,6 +291,19 @@ export const achievementsData: Achievement[] = [
   },
   // ─── COURSES ───────────────────────────────────────────────────────────────
   {
+    id: "course-hackerrank-java-basic",
+    title: "Java (Basic)",
+    issuer: "HackerRank",
+    category: "Courses",
+    subCategory: "Skill Certifications",
+    issueDate: "2026-12-01",
+    credentialId: "17A23267F88A",
+    skills: ["Java", "Object-Oriented Programming", "Core Java", "Data Structures", "Problem Solving"],
+    description: "Passed the HackerRank Java (Basic) skill certification test, verifying foundational proficiency in Java syntax, object-oriented programming, data structures, and exception handling.",
+    url: "https://www.hackerrank.com/certificates/17A23267F88A",
+    image: "/certificates/hackerrank_java_basic.png"
+  },
+  {
     id: "course-hackerrank-sql-advanced",
     title: "SQL (Advanced)",
     issuer: "HackerRank",
