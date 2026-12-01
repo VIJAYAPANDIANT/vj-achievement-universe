@@ -255,6 +255,32 @@ export const achievementsData: Achievement[] = [
   },
   // ─── COURSES ───────────────────────────────────────────────────────────────
   {
+    id: "course-hackerrank-sql-advanced",
+    title: "SQL (Advanced)",
+    issuer: "HackerRank",
+    category: "Courses",
+    subCategory: "Skill Certifications",
+    issueDate: "2026-11-30",
+    credentialId: "368EF15BF9F5",
+    skills: ["SQL", "Relational Databases", "Query Optimization", "Window Functions", "CTEs", "Data Modeling"],
+    description: "Passed the HackerRank SQL (Advanced) skill certification test, verifying advanced proficiency in query optimization, window functions, complex joins, CTEs, and relational data modeling.",
+    url: "https://www.hackerrank.com/certificates/368EF15BF9F5",
+    image: "/certificates/hackerrank_sql_advanced.png"
+  },
+  {
+    id: "course-hackerrank-sql-intermediate",
+    title: "SQL (Intermediate)",
+    issuer: "HackerRank",
+    category: "Courses",
+    subCategory: "Skill Certifications",
+    issueDate: "2026-11-30",
+    credentialId: "6BD215F02CBD",
+    skills: ["SQL", "Relational Databases", "Complex Joins", "Subqueries", "Aggregations", "Database Queries"],
+    description: "Passed the HackerRank SQL (Intermediate) skill certification test, validating proficiency in complex joins, subqueries, unions, and analytical database aggregations.",
+    url: "https://www.hackerrank.com/certificates/6BD215F02CBD",
+    image: "/certificates/hackerrank_sql_intermediate.png"
+  },
+  {
     id: "course-cisco-ccna-switching-routing-wireless-essentials",
     title: "CCNA: Switching, Routing, and Wireless Essentials",
     issuer: "Easwari Engineering College & Cisco Networking Academy",
