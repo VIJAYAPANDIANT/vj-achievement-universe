@@ -1125,6 +1125,18 @@ export const achievementsData: Achievement[] = [
     place: "Participation"
   },
   {
+    id: "competition-tata-imagination-challenge-quiz-2026",
+    title: "Tata Quiz - Tata Imagination Challenge 2026",
+    issuer: "Tata Group",
+    category: "Competitions",
+    subCategory: "Business Quizzes",
+    issueDate: "2026-11-24",
+    skills: ["General Quiz", "Business Innovation", "Strategic Thinking", "Problem Solving"],
+    description: "Participated in the Tata Quiz of Tata Imagination Challenge 2026 organised by Tata Group on Unstop.",
+    image: "/certificates/tata_imagination_challenge_quiz_2026.png",
+    place: "Participation"
+  },
+  {
     id: "competition-techverse-ml-verse-overall",
     title: "ML Verse: The Machine Learning Challenge",
     issuer: "TechVerse Solutions & Unstop",
@@ -1230,6 +1242,18 @@ export const achievementsData: Achievement[] = [
     skills: ["Frontend Development", "Web Development", "Team Tech Miracle", "UI/UX Design", "Problem Solving"],
     description: "Participated as part of Team Tech Miracle in Next Station 2026 organized by Frontend Arena on Unstop.",
     image: "/certificates/unstop_frontend_arena_next_station_2026.png",
+    place: "Participation"
+  },
+  {
+    id: "competition-unstop-vibex-codes-26",
+    title: "VibeX codes 26",
+    issuer: "globalyogacourse & Unstop",
+    category: "Competitions",
+    subCategory: "Coding Contests",
+    issueDate: "2026-11-01",
+    skills: ["Coding", "Vibe Coding", "Software Development", "Team Tech Miracle", "Problem Solving"],
+    description: "Participated as part of Team Tech Miracle in VibeX codes 26 organised by globalyogacourse on Unstop.",
+    image: "/certificates/unstop_vibex_codes_26.png",
     place: "Participation"
   },
   {
