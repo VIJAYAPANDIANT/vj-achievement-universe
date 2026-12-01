@@ -130,6 +130,18 @@ export const achievementsData: Achievement[] = [
     place: "Top 500 Rank"
   },
   {
+    id: "hackathon-product-space-agentic-ai",
+    title: "Agentic AI Hackathon",
+    issuer: "Product Space & Unstop",
+    category: "Hackathons",
+    subCategory: "AI Hackathons",
+    issueDate: "2026-11-04",
+    skills: ["Agentic AI", "Generative AI", "AI Systems", "Rapid Prototyping", "Problem Solving", "Hackathons"],
+    description: "Participated in the Agentic AI Hackathon (AI Hackathon for Builders) organised by Product Space on Unstop.",
+    image: "/certificates/product_space_agentic_ai_hackathon.png",
+    place: "Participation"
+  },
+  {
     id: "hackathon-genie-hive-project-eclipse",
     title: "Project : Eclipse Hackathon",
     issuer: "Genie Hive & Unstop",
@@ -1086,6 +1098,42 @@ export const achievementsData: Achievement[] = [
     skills: ["Google Gemini", "Generative AI", "Game Concept Design", "Prompt Engineering", "Creative AI", "Nano Banana", "Google Student Ambassador Program"],
     description: "Actively participated in the Product Trial organised under the Google Student Ambassador Program 2026, creating an original game concept using Gemini and bringing its world to life with Nano Banana.",
     image: "/certificates/google_game_on_imagine_the_impossible.png",
+    place: "Participation"
+  },
+  {
+    id: "competition-techverse-ml-verse-assessment",
+    title: "ML Verse: The Machine Learning Challenge - Assessment",
+    issuer: "TechVerse Solutions & Unstop",
+    category: "Competitions",
+    subCategory: "AI Challenges",
+    issueDate: "2026-11-09",
+    skills: ["Machine Learning", "Artificial Intelligence", "Data Science", "Problem Solving", "Algorithms"],
+    description: "Participated in the Assessment round of ML Verse: The Machine Learning Challenge organised by TechVerse Solutions on Unstop.",
+    image: "/certificates/techverse_ml_verse_assessment.png",
+    place: "Participation"
+  },
+  {
+    id: "competition-techverse-coreverse-assessment",
+    title: "CoreVerse : The Computer Fundamentals Challenge - Assessment",
+    issuer: "TechVerse Solutions & Unstop",
+    category: "Competitions",
+    subCategory: "Tech Challenges",
+    issueDate: "2026-11-09",
+    skills: ["Computer Fundamentals", "Operating Systems", "DBMS", "Computer Networks", "Problem Solving"],
+    description: "Participated in the Assessment round of CoreVerse : The Computer Fundamentals Challenge organised by TechVerse Solutions on Unstop.",
+    image: "/certificates/techverse_coreverse_assessment.png",
+    place: "Participation"
+  },
+  {
+    id: "competition-icc-codeclash-2026",
+    title: "ICC CodeClash 2026",
+    issuer: "Innoverse Coding Club, Chandigarh University",
+    category: "Competitions",
+    subCategory: "Coding Contests",
+    issueDate: "2026-11-07",
+    skills: ["Competitive Programming", "Coding", "Algorithms", "Data Structures", "Problem Solving"],
+    description: "Participated in ICC CodeClash 2026 organized by the Innoverse Coding Club, Chandigarh University, Uttar Pradesh, in partnership with Unstop, GeeksforGeeks, and ElevenLabs, demonstrating commendable performance throughout the competition.",
+    image: "/certificates/icc_codeclash_2026.png",
     place: "Participation"
   },
   {
