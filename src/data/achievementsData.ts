@@ -130,6 +130,30 @@ export const achievementsData: Achievement[] = [
     place: "Top 500 Rank"
   },
   {
+    id: "hackathon-vit-gravitas26-devjams26",
+    title: "DevJams'26 - graVITas'26",
+    issuer: "Vellore Institute of Technology (VIT), Vellore & Unstop",
+    category: "Hackathons",
+    subCategory: "Tech Hackathons",
+    issueDate: "2026-11-18",
+    skills: ["Hackathons", "Team Ast", "Software Engineering", "Full-Stack Development", "Rapid Prototyping", "Innovation"],
+    description: "Participated as part of Team Ast in DevJams'26 of graVITas'26 organised by Vellore Institute of Technology (VIT), Vellore on Unstop.",
+    image: "/certificates/vit_gravitas26_devjams26_hackathon.png",
+    place: "Participation"
+  },
+  {
+    id: "hackathon-product-space-genai-product-hackathon",
+    title: "Gen-AI Product Hackathon",
+    issuer: "Product Space & Unstop",
+    category: "Hackathons",
+    subCategory: "AI Hackathons",
+    issueDate: "2026-11-15",
+    skills: ["Generative AI", "AI Product Design", "Team Gen AI", "Rapid Prototyping", "Product Engineering", "Hackathons"],
+    description: "Participated as part of Team Gen AI in Gen-AI Product Hackathon organised by Product Space on Unstop.",
+    image: "/certificates/product_space_genai_product_hackathon.png",
+    place: "Participation"
+  },
+  {
     id: "hackathon-product-space-agentic-ai",
     title: "Agentic AI Hackathon",
     issuer: "Product Space & Unstop",
@@ -1098,6 +1122,18 @@ export const achievementsData: Achievement[] = [
     skills: ["Google Gemini", "Generative AI", "Game Concept Design", "Prompt Engineering", "Creative AI", "Nano Banana", "Google Student Ambassador Program"],
     description: "Actively participated in the Product Trial organised under the Google Student Ambassador Program 2026, creating an original game concept using Gemini and bringing its world to life with Nano Banana.",
     image: "/certificates/google_game_on_imagine_the_impossible.png",
+    place: "Participation"
+  },
+  {
+    id: "competition-gronex-national-machine-coding-lld-debugging",
+    title: "National Machine Coding, LLD and Production Debugging Contest",
+    issuer: "Gronex & Unstop",
+    category: "Competitions",
+    subCategory: "Coding Contests",
+    issueDate: "2026-11-15",
+    skills: ["Machine Coding", "Low-Level Design (LLD)", "Production Debugging", "System Design", "Problem Solving", "Software Engineering"],
+    description: "Participated in the National Machine Coding, LLD and Production Debugging Contest organised by Gronex on Unstop.",
+    image: "/certificates/gronex_national_machine_coding_lld_debugging.png",
     place: "Participation"
   },
   {
