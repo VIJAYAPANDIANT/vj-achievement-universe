@@ -1125,6 +1125,42 @@ export const achievementsData: Achievement[] = [
     place: "Participation"
   },
   {
+    id: "competition-techverse-ml-verse-overall",
+    title: "ML Verse: The Machine Learning Challenge",
+    issuer: "TechVerse Solutions & Unstop",
+    category: "Competitions",
+    subCategory: "AI Challenges",
+    issueDate: "2026-11-22",
+    skills: ["Machine Learning", "Artificial Intelligence", "Data Science", "Model Building", "Problem Solving"],
+    description: "Participated in ML Verse: The Machine Learning Challenge organised by TechVerse Solutions on Unstop.",
+    image: "/certificates/techverse_ml_verse_overall.png",
+    place: "Participation"
+  },
+  {
+    id: "competition-techverse-cyberverse-overall",
+    title: "CyberVerse: The Cybersecurity Challenge",
+    issuer: "TechVerse Solutions & Unstop",
+    category: "Competitions",
+    subCategory: "Tech Challenges",
+    issueDate: "2026-11-22",
+    skills: ["Cybersecurity", "Network Security", "Information Security", "Threat Analysis", "Problem Solving"],
+    description: "Participated in CyberVerse: The Cybersecurity Challenge organised by TechVerse Solutions on Unstop.",
+    image: "/certificates/techverse_cyberverse_overall.png",
+    place: "Participation"
+  },
+  {
+    id: "competition-techverse-coreverse-overall",
+    title: "CoreVerse : The Computer Fundamentals Challenge",
+    issuer: "TechVerse Solutions & Unstop",
+    category: "Competitions",
+    subCategory: "Tech Challenges",
+    issueDate: "2026-11-22",
+    skills: ["Computer Fundamentals", "Operating Systems", "DBMS", "Computer Networks", "Problem Solving"],
+    description: "Participated in CoreVerse : The Computer Fundamentals Challenge organised by TechVerse Solutions on Unstop.",
+    image: "/certificates/techverse_coreverse_overall.png",
+    place: "Participation"
+  },
+  {
     id: "competition-gronex-national-machine-coding-lld-debugging",
     title: "National Machine Coding, LLD and Production Debugging Contest",
     issuer: "Gronex & Unstop",
