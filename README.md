@@ -257,7 +257,7 @@ To boot this telemetry console in your local development environment:
 | **Institution** | SRM Easwari Engineering College, Chennai, India |
 | **Core Specialization** | Full-Stack Software Engineering • UI/UX Design (Figma, Canva, WordPress) • AI/ML Systems • Cloud & Network Infrastructure |
 | **Direct Comms** | 📧 [vijayapandian112007@gmail.com](mailto:vijayapandian112007@gmail.com) |
-| **Curriculum Vitae** | 📄 [Download Official Curriculum Vitae](https://drive.google.com/file/d/10a4hRhKhG9I_VOeHNyssMPDaDEJdsBsJ/view?usp=sharing) |
+| **Curriculum Vitae** | 📄 [Download Official Curriculum Vitae](https://drive.google.com/file/d/1lROnQ_JwbtgpKl0Ozz9yuO4nzDhOSLic/view?usp=drive_link) |
 
 <br/>
 
