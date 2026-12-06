@@ -190,6 +190,18 @@ export const achievementsData: Achievement[] = [
     place: "Participation"
   },
   {
+    id: "hackathon-easwari-hack4purpose-phase1",
+    title: "Hack4Purpose (Phase 1 - Idea Submission)",
+    issuer: "Easwari Engineering College, DPurpose Foundation & IET",
+    category: "Hackathons",
+    subCategory: "Tech Hackathons",
+    issueDate: "2026-10-15",
+    skills: ["Hackathons", "Idea Pitching", "Problem Solving", "Innovation", "Social Impact", "Software Engineering"],
+    description: "Participated in Phase 1 - Idea Submission of Hack4Purpose held on 15 October 2026, organized by the Department of Computer Science and Engineering, Easwari Engineering College (Autonomous), in association with DPurpose Foundation and The Institution of Engineering and Technology (IET).",
+    image: "/certificates/easwari_hack4purpose_phase1.jpg",
+    place: "Participation"
+  },
+  {
     id: "hackathon-build-fast-with-ai-idea-submission",
     title: "Build Fast with AI - Idea Submission",
     issuer: "Build Fast with AI",
