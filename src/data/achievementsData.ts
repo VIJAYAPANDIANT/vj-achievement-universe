@@ -21,6 +21,28 @@ export interface Achievement {
 export const achievementsData: Achievement[] = [
   // ─── INTERNSHIPS ───────────────────────────────────────────────────────────
   {
+    id: "internship-shadowfox-fullstack",
+    title: "Full-Stack Developer Intern",
+    issuer: "ShadowFox",
+    category: "Internships",
+    subCategory: "Online Internships",
+    issueDate: "2026-11-30",
+    skills: ["Full Stack Development", "Frontend Development", "Backend Development", "Web Applications", "Software Engineering"],
+    description: "Successfully completed a One-month Virtual Internship as Full-Stack Developer Intern at ShadowFox from November 1, 2026 to November 30, 2026, demonstrating exceptional performance.",
+    image: "/certificates/shadowfox_fullstack_internship.jpg"
+  },
+  {
+    id: "internship-career-solutions-fullstack",
+    title: "Full Stack Development Intern",
+    issuer: "Career Solutions",
+    category: "Internships",
+    subCategory: "Industry Internships",
+    issueDate: "2026-10-07",
+    skills: ["Full Stack Development", "Web Development", "Project Development", "Technical Training", "Software Engineering"],
+    description: "Successfully completed the Full Stack Development internship program at Career Solutions (Chennai) from September 7, 2026 to October 7, 2026. Demonstrated dedication, sincerity, and active participation in practical learning sessions, project activities, and technical training.",
+    image: "/certificates/career_solutions_fullstack_internship.jpg"
+  },
+  {
     id: "internship-bharatcares-ibm-genai-cloud",
     title: "IBM SkillsBuild Gen AI & Cloud Computing Intern",
     issuer: "BharatCares & IBM SkillsBuild",
