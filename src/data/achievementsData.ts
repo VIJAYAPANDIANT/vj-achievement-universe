@@ -118,6 +118,42 @@ export const achievementsData: Achievement[] = [
   },
   // ─── HACKATHONS ────────────────────────────────────────────────────────────
   {
+    id: "hackathon-hax-baby-404",
+    title: "404 Hackathon",
+    issuer: "haX baby & Unstop",
+    category: "Hackathons",
+    subCategory: "Tech Hackathons",
+    issueDate: "2026-12-15",
+    skills: ["Hackathons", "Team Universe", "Software Engineering", "Rapid Prototyping", "Problem Solving", "Innovation"],
+    description: "Participated as part of Team Universe in the 404 Hackathon organised by haX baby on Unstop.",
+    image: "/certificates/unstop_hax_baby_404_hackathon.jpg",
+    place: "Participation"
+  },
+  {
+    id: "hackathon-unstop-elite-coders-codesprint-2026-participation",
+    title: "Codesprint 2026 - Participation",
+    issuer: "Elite Coders & Unstop",
+    category: "Hackathons",
+    subCategory: "Open Source Hackathons",
+    issueDate: "2026-12-07",
+    skills: ["Open Source", "Team Universe", "MVP Development", "Rapid Prototyping", "Software Engineering", "Hackathons"],
+    description: "Participated as part of Team Universe in Codesprint 2026 organised by Elite Coders on Unstop.",
+    image: "/certificates/unstop_elite_coders_codesprint_2026_participation.png",
+    place: "Participation"
+  },
+  {
+    id: "hackathon-code-a-nova-buildx",
+    title: "BUiLDX",
+    issuer: "Code-A-Nova & Unstop",
+    category: "Hackathons",
+    subCategory: "Tech Hackathons",
+    issueDate: "2026-12-06",
+    skills: ["Hackathons", "Team Tech Miracle", "Full-Stack Development", "Rapid Prototyping", "Innovation", "Problem Solving"],
+    description: "Participated as part of Team Tech Miracle in BUiLDX organised by Code-A-Nova on Unstop.",
+    image: "/certificates/unstop_code_a_nova_buildx.png",
+    place: "Participation"
+  },
+  {
     id: "hackathon-elite-coders-codesprint-2026",
     title: "Codesprint 2026",
     issuer: "Elite Coders & UPES ACM",
@@ -1125,6 +1161,30 @@ export const achievementsData: Achievement[] = [
     image: "/certificates/guvi_data_analytics_tools_webinar.png"
   },
   // ─── COMPETITIONS ──────────────────────────────────────────────────────────
+  {
+    id: "competition-campuscrew-excellence-top-performer-2026",
+    title: "CampusCrew Ambassador Program - Certificate of Excellence",
+    issuer: "CampusCrew",
+    category: "Competitions",
+    subCategory: "Tech Quizzes",
+    issueDate: "2026-12-21",
+    skills: ["Technical Quizzes", "Problem Solving", "Leadership", "Community Ambassador", "Top Performer"],
+    description: "Awarded Certificate of Excellence (Top Performers Edition) for finishing among the best in CampusCrew's quizzes and receiving an exclusive priority invite to join the CampusCrew Ambassador Program.",
+    image: "/certificates/campuscrew_excellence_top_performer_2026.jpg",
+    place: "Top Performer"
+  },
+  {
+    id: "competition-upes-code-sprint",
+    title: "Code Sprint",
+    issuer: "University of Petroleum & Energy Studies (UPES), Dehradun & Unstop",
+    category: "Competitions",
+    subCategory: "Coding Contests",
+    issueDate: "2026-12-07",
+    skills: ["Competitive Programming", "Coding", "Team Tech Miracle", "Algorithms", "Data Structures", "Problem Solving"],
+    description: "Participated as part of Team Tech Miracle in Code Sprint organised by University of Petroleum & Energy Studies (UPES), Dehradun on Unstop.",
+    image: "/certificates/unstop_upes_code_sprint.png",
+    place: "Participation"
+  },
   {
     id: "competition-hackerrank-psit-techrush-quiz",
     title: "TechRush - The Ultimate Tech Quiz",
