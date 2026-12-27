@@ -48,7 +48,7 @@ export const CommandCenter: React.FC = () => {
     ).length;
 
     // Count projects built (Hackathons usually have project titles)
-    const projects = achievementsData.filter(a => a.projectTitle).length + 8; // base + mock extra personal projects
+    const projects = achievementsData.filter(a => a.projectTitle).length + 10; // base + mock extra personal projects
 
     return { courses, hackathons, wins, internships, workshops, competitions, badges, projects };
   }, []);
