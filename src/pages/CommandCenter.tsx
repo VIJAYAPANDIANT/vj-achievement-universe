@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Activity, Award, Radar, Network, Terminal, 
@@ -22,8 +22,9 @@ export const CommandCenter: React.FC = () => {
   const [radarRotating, setRadarRotating] = useState(true);
   const [isScanning, setIsScanning] = useState(false);
   const [scanProgress, setScanProgress] = useState(0);
-  const [selectedFeatured, setSelectedFeatured] = useState<string | null>(null);
+  const [selectedFeatured, setSelectedFeatured] = useState<string | null>('shadowfox-fullstack');
   const [selectedRadarSkill, setSelectedRadarSkill] = useState<string | null>(null);
+  const featuredDetailsRef = useRef<HTMLDivElement>(null);
 
   // Compute stats from achievementsData
   const stats = useMemo(() => {
@@ -131,8 +132,162 @@ export const CommandCenter: React.FC = () => {
     { name: 'Download Resume', icon: '📄', url: 'https://drive.google.com/file/d/1lROnQ_JwbtgpKl0Ozz9yuO4nzDhOSLic/view?usp=drive_link', color: 'hover:text-pink-400 hover:border-pink-500/30 hover:bg-pink-950/20', isAction: true },
   ];
 
-  // Featured items definitions matching achievementsData (10 balanced items)
+  // Featured items definitions matching achievementsData (16 balanced items covering all key topics)
   const featuredAchievements = [
+    {
+      id: 'shadowfox-fullstack',
+      tag: '🚀 FULL-STACK INTERNSHIP',
+      title: 'Full-Stack Developer Intern',
+      place: 'ShadowFox',
+      description: 'Successfully completed a one-month virtual internship as a Full-Stack Developer Intern at ShadowFox (Nov 2026), engineering end-to-end web modules and scalable application interfaces.',
+      skills: ['Full Stack Development', 'Frontend Development', 'Backend Development', 'Web Applications'],
+      glow: 'shadow-[0_0_20px_rgba(168,85,247,0.3)] border-purple-500/25',
+      accentColor: 'text-purple-400',
+      badge: '🚀 FULL-STACK INTERN'
+    },
+    {
+      id: 'career-solutions-fullstack',
+      tag: '💻 INDUSTRY INTERNSHIP',
+      title: 'Full Stack Development Intern',
+      place: 'Career Solutions',
+      description: 'Completed the Full Stack Development industry internship at Career Solutions, Chennai (Sep–Oct 2026), actively building full-stack project workflows and participating in practical technical training.',
+      skills: ['Full Stack Development', 'Web Development', 'Project Development', 'Technical Training'],
+      glow: 'shadow-[0_0_20px_rgba(6,182,212,0.3)] border-cyan-500/25',
+      accentColor: 'text-cyan-400',
+      badge: '💻 INDUSTRY INTERN'
+    },
+    {
+      id: 'aws-ai-practitioner',
+      tag: '☁️ AWS CLOUD & AI',
+      title: 'AWS Certified AI Practitioner',
+      place: 'Amazon Web Services',
+      description: 'Earned the official AWS Certified AI Practitioner certification (Nov 2026), validating expertise in artificial intelligence, machine learning concepts, and AWS generative AI services.',
+      skills: ['AWS Certified', 'Artificial Intelligence', 'Machine Learning', 'Generative AI', 'Cloud Computing'],
+      glow: 'shadow-[0_0_20px_rgba(249,115,22,0.3)] border-orange-500/25',
+      accentColor: 'text-orange-400',
+      badge: '☁️ AWS AI CERTIFIED'
+    },
+    {
+      id: 'cisco-ccna-srwe',
+      tag: '🌐 NETWORK ENGINEERING',
+      title: 'CCNA: Switching, Routing & Wireless',
+      place: 'Cisco & Easwari Eng.',
+      description: 'Completed CCNA: Switching, Routing, and Wireless Essentials & Introduction to Networks via Cisco Networking Academy, mastering VLANs, routing protocols, and wireless LAN infrastructure.',
+      skills: ['CCNA', 'Switching & Routing', 'Wireless Essentials', 'VLANs', 'Network Security'],
+      glow: 'shadow-[0_0_20px_rgba(59,130,246,0.3)] border-blue-500/25',
+      accentColor: 'text-blue-400',
+      badge: '🌐 CCNA CERTIFIED'
+    },
+    {
+      id: 'codesprint-top-500',
+      tag: '🏅 NATIONAL HACKATHON',
+      title: 'Codesprint 2026 (Top 500 Rank)',
+      place: 'Elite Coders & UPES ACM',
+      description: 'Achieved Top 500 RANK in Codesprint 2026 selected from over 15,000+ participants nationwide throughout the Idea-to-MVP Open Source Pitch cycle.',
+      skills: ['Open Source', 'MVP Development', 'Problem Solving', 'Rapid Prototyping'],
+      glow: 'shadow-[0_0_20px_rgba(234,179,8,0.3)] border-amber-500/25',
+      accentColor: 'text-amber-400',
+      badge: '🏅 TOP 500 / 15K+'
+    },
+    {
+      id: 'build-fast-ai-winner',
+      tag: '🏆 HACKATHON WINNER',
+      title: 'AI Build Challenge Winner',
+      place: 'Build Fast with AI',
+      description: 'Declared Winner of the Build Fast with AI: AI Build Challenge 2026, delivering rapid prototyping Gen AI applications.',
+      skills: ['Generative AI', 'Rapid Prototyping', 'AI Engineering', 'Full-Stack Development'],
+      glow: 'shadow-[0_0_20px_rgba(249,115,22,0.3)] border-orange-500/25',
+      accentColor: 'text-orange-400',
+      badge: '🏆 AI CHAMPION'
+    },
+    {
+      id: 'easwari-iis-winner',
+      tag: '🏆 INNOVATION CHALLENGE',
+      title: 'Project Challenge Winner',
+      place: 'Easwari Eng. & Nokia',
+      description: 'Secured Winner in the Project Challenge at Industry Institution Summit 8.0 ("AI: Transforming Ideas into Impact") with Technology Partner Nokia.',
+      skills: ['Artificial Intelligence', 'System Design', 'Full Stack Prototype', 'Presentation'],
+      glow: 'shadow-[0_0_20px_rgba(249,115,22,0.3)] border-orange-500/25',
+      accentColor: 'text-orange-400',
+      badge: '🏆 1ST PLACE WINNER'
+    },
+    {
+      id: 'campuscrew-excellence',
+      tag: '⭐ TOP PERFORMER',
+      title: 'Certificate of Excellence',
+      place: 'CampusCrew',
+      description: 'Awarded Certificate of Excellence (Top Performers Edition) for finishing among the best in CampusCrew quizzes and receiving an exclusive priority invite to the Ambassador Program.',
+      skills: ['Technical Quizzes', 'Problem Solving', 'Leadership', 'Top Performer'],
+      glow: 'shadow-[0_0_20px_rgba(236,72,153,0.3)] border-pink-500/25',
+      accentColor: 'text-pink-400',
+      badge: '⭐ TOP PERFORMER'
+    },
+    {
+      id: 'hackerrank-sql-java',
+      tag: '🗄️ SQL & CORE JAVA',
+      title: 'SQL (Advanced) & Java Certified',
+      place: 'HackerRank',
+      description: 'Earned HackerRank Skill Certifications across SQL (Advanced, Intermediate, Basic) and Java (Basic), verifying mastery in query optimization, window functions, CTEs, and OOP.',
+      skills: ['SQL (Advanced)', 'Java', 'Query Optimization', 'Window Functions', 'CTEs'],
+      glow: 'shadow-[0_0_20px_rgba(16,185,129,0.3)] border-emerald-500/25',
+      accentColor: 'text-emerald-400',
+      badge: '🗄️ SQL ADVANCED'
+    },
+    {
+      id: 'bharatcares-ibm',
+      tag: '☁️ CLOUD & GEN AI',
+      title: 'Gen AI & Cloud Computing Intern',
+      place: 'BharatCares & IBM SkillsBuild',
+      description: 'Completed the 6-week BharatCares & IBM SkillsBuild Gen AI & Cloud Computing Internship in association with AICTE, building cloud-native generative AI workflows.',
+      skills: ['Generative AI', 'Cloud Computing', 'IBM SkillsBuild', 'Cloud Infrastructure'],
+      glow: 'shadow-[0_0_20px_rgba(99,102,241,0.3)] border-indigo-500/25',
+      accentColor: 'text-indigo-400',
+      badge: '☁️ GEN AI INTERN'
+    },
+    {
+      id: 'cognifyz-java',
+      tag: '☕ JAVA BACKEND',
+      title: 'Java Development Intern',
+      place: 'Cognifyz Technologies',
+      description: 'Completed the Java Development Internship at Cognifyz Technologies (Aug–Sep 2025), building core Java components with strong attention to detail and OOP architecture.',
+      skills: ['Java Development', 'Object-Oriented Programming', 'Backend Development', 'Core Java'],
+      glow: 'shadow-[0_0_20px_rgba(59,130,246,0.3)] border-blue-500/25',
+      accentColor: 'text-blue-400',
+      badge: '☕ JAVA DEVELOPER'
+    },
+    {
+      id: 'elevate-sql',
+      tag: '🗄️ DATABASE SYSTEMS',
+      title: 'SQL Developer Intern',
+      place: 'Elevate Labs',
+      description: 'Architected relational schemas, performed database normalization, indexing, and high-performance complex SQL querying during a 4-month SQL Developer Internship.',
+      skills: ['SQL', 'Database Design', 'Query Optimization', 'Analytical Thinking'],
+      glow: 'shadow-[0_0_20px_rgba(20,184,166,0.3)] border-teal-500/25',
+      accentColor: 'text-teal-400',
+      badge: '🗄️ SQL ARCHITECT'
+    },
+    {
+      id: 'codec-uiux',
+      tag: '🎨 UI/UX & JAVA',
+      title: 'UI/UX & Java Developer Intern',
+      place: 'Codec Technologies',
+      description: 'Completed dual AICTE & ICAC Approved internships as UI/UX Designer (Figma, Canva, WordPress) and Java Developer Intern, shipping responsive interfaces and backend modules.',
+      skills: ['UI/UX Design', 'Figma', 'Canva', 'WordPress', 'Java Development'],
+      glow: 'shadow-[0_0_20px_rgba(234,179,8,0.3)] border-amber-500/25',
+      accentColor: 'text-amber-400',
+      badge: '🎨 DUAL INTERNSHIP'
+    },
+    {
+      id: 'product-space-buildathon',
+      tag: '🚀 PRODUCT INNOVATION',
+      title: "AI Product & Agentic AI Hackathons",
+      place: 'Product Space',
+      description: 'Engineered AI product prototypes and autonomous agent workflows across AI Product Buildathon \'26, Agentic AI Hackathon, and Gen-AI Product Hackathon.',
+      skills: ['Product Management', 'Agentic AI', 'Generative AI', 'AI Product Design'],
+      glow: 'shadow-[0_0_20px_rgba(168,85,247,0.3)] border-purple-500/25',
+      accentColor: 'text-purple-400',
+      badge: '🚀 AI PRODUCT LEAD'
+    },
     {
       id: 'zero2site',
       tag: '💼 SYSTEM DEPLOYMENTS',
@@ -145,108 +300,20 @@ export const CommandCenter: React.FC = () => {
       badge: '💼 CORE ARCHITECT'
     },
     {
-      id: 'codec-java',
-      tag: '☕ JAVA BACKEND ARCHITECTURE',
-      title: 'Java Developer Intern',
-      place: 'Codec Technologies',
-      description: 'Engineered backend architectures, OOP components, and system services in an AICTE & ICAC approved internship.',
-      skills: ['Java Development', 'OOP', 'Backend Development'],
-      glow: 'shadow-[0_0_20px_rgba(59,130,246,0.3)] border-blue-500/25',
-      accentColor: 'text-blue-400',
-      badge: '☕ JAVA ARCHITECT'
-    },
-    {
-      id: '1m1b-green',
-      tag: '🌿 SUSTAINABILITY & ESG',
-      title: '1M1B Green Internship',
-      place: '1M1B & AICTE',
-      description: 'Participated in live sustainability projects supported by Salesforce and AICTE, developing sustainable strategy models.',
-      skills: ['Sustainable Mindset', 'Live Projects', 'Sustainability Strategy'],
-      glow: 'shadow-[0_0_20px_rgba(16,185,129,0.3)] border-emerald-500/25',
-      accentColor: 'text-emerald-400',
-      badge: '🌿 SUSTAINABILITY LEAD'
-    },
-    {
-      id: 'build-fast-ai-winner',
-      tag: '🏆 HACKATHON WINNER',
-      title: 'AI Build Challenge Winner',
-      place: 'Build Fast with AI',
-      description: 'Declared Winner of the Build Fast with AI: AI Build Challenge 2026, delivering rapid prototyping Gen AI applications.',
-      skills: ['Generative AI', 'Rapid Prototyping', 'AI Engineering'],
-      glow: 'shadow-[0_0_20px_rgba(249,115,22,0.3)] border-orange-500/25',
-      accentColor: 'text-orange-400',
-      badge: '🏆 AI CHAMPION'
-    },
-    {
-      id: 'product-space-buildathon',
-      tag: '🚀 PRODUCT INNOVATION',
-      title: "AI Product Buildathon '26",
-      place: 'Product Space',
-      description: 'Engineered AI product prototypes demonstrating exceptional commitment during the national AI Product Buildathon.',
-      skills: ['Product Management', 'Artificial Intelligence', 'AI Product Design'],
-      glow: 'shadow-[0_0_20px_rgba(168,85,247,0.3)] border-purple-500/25',
-      accentColor: 'text-purple-400',
-      badge: '🚀 AI PRODUCT LEAD'
-    },
-    {
-      id: 'codec-uiux',
-      tag: '🎨 UI/UX ARCHITECTURE',
-      title: 'UI/UX Designer Intern',
-      place: 'Codec Technologies',
-      description: 'Designed wireframes, prototypes, user journey workflows, and cohesive UI component systems using Figma, Canva, and WordPress.',
-      skills: ['UI/UX Design', 'Figma', 'Canva', 'WordPress', 'Wireframing', 'Prototyping'],
-      glow: 'shadow-[0_0_20px_rgba(234,179,8,0.3)] border-amber-500/25',
-      accentColor: 'text-amber-400',
-      badge: '🎨 UI/UX DESIGNER'
-    },
-    {
-      id: 'bharatcares-ibm',
-      tag: '☁️ CLOUD & GEN AI',
-      title: 'Gen AI & Cloud Computing Intern',
-      place: 'BharatCares & IBM SkillsBuild',
-      description: 'Completed comprehensive cloud computing architectures and enterprise generative AI solutions training with IBM SkillsBuild.',
-      skills: ['Generative AI', 'Cloud Computing', 'IBM SkillsBuild', 'AI Ethics'],
-      glow: 'shadow-[0_0_20px_rgba(99,102,241,0.3)] border-indigo-500/25',
-      accentColor: 'text-indigo-400',
-      badge: '☁️ GEN AI INTERN'
-    },
-    {
-      id: 'elevate-sql',
-      tag: '🗄️ DATABASE SYSTEMS',
-      title: 'SQL Developer Intern',
-      place: 'Elevate Labs',
-      description: 'Architected relational schemas, performed database normalization, indexing, and high-performance complex SQL querying.',
-      skills: ['SQL', 'Relational Schemas', 'Query Optimization', 'Database Normalization'],
-      glow: 'shadow-[0_0_20px_rgba(20,184,166,0.3)] border-teal-500/25',
-      accentColor: 'text-teal-400',
-      badge: '🗄️ SQL ARCHITECT'
-    },
-    {
       id: 'ibm-1m1b-ai',
-      tag: '🌱 SUSTAINABLE AI',
-      title: 'AI for Sustainability Intern',
-      place: '1M1B & IBM SkillsBuild',
-      description: 'Built AI-driven sustainable development models and participated in real-world community impact projects.',
-      skills: ['AI for Sustainability', 'Social Impact', 'Machine Learning', 'Data Ethics'],
+      tag: '🌱 SUSTAINABLE AI & ESG',
+      title: 'AI for Sustainability & Green Intern',
+      place: '1M1B, IBM & AICTE',
+      description: 'Built Agentic AI and RAG systems mapped to UN SDGs in the AI for Sustainability Virtual Internship (IBM SkillsBuild) and 1M1B Green Internship (supported by Salesforce).',
+      skills: ['Agentic AI', 'RAG Systems', 'Responsible AI', 'Sustainability Strategy'],
       glow: 'shadow-[0_0_20px_rgba(34,197,94,0.3)] border-green-500/25',
       accentColor: 'text-green-400',
       badge: '🌱 GREEN AI FELLOW'
-    },
-    {
-      id: 'easwari-iis-winner',
-      tag: '🏆 INNOVATION CHALLENGE',
-      title: 'Project Challenge Winner',
-      place: 'Easwari Eng. College & Nokia',
-      description: 'Secured top honors presenting an innovative IoT and software automation solution at the Nokia-sponsored Innovation Challenge.',
-      skills: ['Innovation Challenge', 'IoT Integration', 'Full Stack Prototype', 'Presentation'],
-      glow: 'shadow-[0_0_20px_rgba(249,115,22,0.3)] border-orange-500/25',
-      accentColor: 'text-orange-400',
-      badge: '🏆 1ST PLACE WINNER'
     }
   ];
 
   return (
-    <div className="w-full max-w-7xl mx-auto px-6 py-8 select-none font-mono text-slate-100">
+    <div className="w-full max-w-7xl mx-auto px-3.5 sm:px-6 py-6 sm:py-8 select-none font-mono text-slate-100">
 
 
       {/* ─── MAIN GRID LAYOUT ─── */}
@@ -476,75 +543,88 @@ export const CommandCenter: React.FC = () => {
                 </div>
 
                 {/* Featured Achievements list */}
-                <div className="bg-glass-card border border-white/5 rounded-2xl p-6 relative overflow-hidden">
-                  <h3 className="text-xs text-purple-400 font-bold border-b border-white/10 pb-3 mb-5 tracking-wider flex items-center gap-2">
-                    <Award size={14} />
-                    🎖️ FEATURED HOLOGRAPHIC ACHIEVEMENTS
+                <div className="bg-glass-card border border-white/5 rounded-2xl p-3.5 sm:p-6 relative overflow-x-hidden">
+                  <h3 className="text-xs text-purple-400 font-bold border-b border-white/10 pb-3 mb-4 sm:mb-5 tracking-wider flex items-center gap-2">
+                    <Award size={14} className="shrink-0" />
+                    <span>🎖️ FEATURED HOLOGRAPHIC ACHIEVEMENTS</span>
                   </h3>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                  <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-4">
                     {featuredAchievements.map((item) => (
                       <motion.div
                         key={item.id}
-                        onClick={() => { playClick(); setSelectedFeatured(selectedFeatured === item.id ? null : item.id); }}
+                        onClick={() => {
+                          playClick();
+                          setSelectedFeatured(item.id);
+                          if (window.innerWidth < 1024) {
+                            setTimeout(() => {
+                              featuredDetailsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                            }, 80);
+                          }
+                        }}
                         onMouseEnter={playHover}
                         whileHover={{ y: -3 }}
-                        className={`border rounded-xl p-4 cursor-pointer bg-slate-950/60 transition-all flex flex-col justify-between min-h-[140px] text-left relative ${
+                        className={`border rounded-xl p-3 sm:p-4 cursor-pointer bg-slate-950/60 transition-all flex flex-col justify-between min-h-[128px] sm:min-h-[145px] text-left relative min-w-0 break-words touch-manipulation ${
                           selectedFeatured === item.id 
-                            ? 'bg-glass border-cyan-500/40 shadow-[0_0_15px_rgba(6,182,212,0.15)] scale-[1.02]' 
+                            ? 'bg-glass border-cyan-500/50 shadow-[0_0_15px_rgba(6,182,212,0.2)] scale-[1.01]' 
                             : 'border-white/5 hover:border-white/10 hover:bg-slate-900/40'
                         }`}
                       >
                         <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-cyan-400/20 to-transparent transform -translate-y-full hover:animate-[scan_1.5s_linear_infinite]" />
                         
-                        <div className="flex flex-col gap-2">
-                          <span className="text-[8px] text-slate-500 font-bold">{item.tag}</span>
-                          <h4 className="text-[11px] font-bold text-white leading-tight">{item.title}</h4>
+                        <div className="flex flex-col gap-1.5 min-w-0">
+                          <span className="text-[8px] text-slate-500 font-bold leading-tight break-words">{item.tag}</span>
+                          <h4 className="text-[10px] sm:text-[11px] font-bold text-white leading-snug break-words">{item.title}</h4>
                         </div>
 
-                        <div className="flex flex-col gap-1.5 mt-4">
-                          <span className={`text-[10px] font-bold ${item.accentColor}`}>{item.place}</span>
-                          <span className="text-[9px] text-slate-500 bg-white/3 border border-white/5 px-1.5 py-0.5 rounded-md text-center">{item.badge}</span>
+                        <div className="flex flex-col gap-1.5 mt-3 min-w-0">
+                          <span className={`text-[9px] sm:text-[10px] font-bold leading-tight break-words ${item.accentColor}`}>{item.place}</span>
+                          <span className="text-[8px] sm:text-[9px] text-slate-400 bg-white/3 border border-white/5 px-1.5 py-0.5 rounded-md text-center break-words leading-tight">{item.badge}</span>
                         </div>
                       </motion.div>
                     ))}
                   </div>
 
                   {/* Featured Details Expansion Card */}
-                  <AnimatePresence>
-                    {selectedFeatured && (() => {
-                      const details = featuredAchievements.find(f => f.id === selectedFeatured);
-                      if (!details) return null;
-                      return (
-                        <motion.div
-                          initial={{ opacity: 0, height: 0 }}
-                          animate={{ opacity: 1, height: 'auto' }}
-                          exit={{ opacity: 0, height: 0 }}
-                          className="mt-6 p-4 rounded-xl border border-cyan-500/20 bg-cyan-950/10"
-                        >
-                          <div className="flex justify-between items-start gap-4">
-                            <div className="flex flex-col">
-                              <span className="text-[9px] text-cyan-400 font-bold tracking-widest">{details.tag}</span>
-                              <h4 className="text-sm font-black text-white mt-1 uppercase">{details.title}</h4>
-                              <p className="text-xs text-slate-300 mt-2 leading-relaxed">{details.description}</p>
-                            </div>
-                            <span className={`text-xs font-bold whitespace-nowrap bg-white/5 border border-white/10 px-2.5 py-1 rounded-md text-glow-cyan ${details.accentColor}`}>
-                              {details.place}
-                            </span>
-                          </div>
-                          
-                          <div className="flex flex-wrap items-center gap-2 mt-4 pt-3 border-t border-white/5">
-                            <span className="text-[9px] text-slate-500 font-bold mr-1">SKILLS DEMONSTRATED:</span>
-                            {details.skills.map((s, idx) => (
-                              <span key={idx} className="text-[9px] bg-slate-900 border border-white/5 px-2 py-0.5 rounded text-slate-300">
-                                {s}
+                  <div ref={featuredDetailsRef} className="w-full min-w-0">
+                    <AnimatePresence mode="wait">
+                      {selectedFeatured && (() => {
+                        const details = featuredAchievements.find(f => f.id === selectedFeatured);
+                        if (!details) return null;
+                        return (
+                          <motion.div
+                            key={details.id}
+                            initial={{ opacity: 0, y: 8 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            exit={{ opacity: 0, y: -6 }}
+                            transition={{ duration: 0.2 }}
+                            className="mt-5 sm:mt-6 p-3.5 sm:p-5 rounded-xl border border-cyan-500/25 bg-cyan-950/15 w-full min-w-0"
+                          >
+                            <div className="flex flex-col sm:flex-row justify-between items-start gap-2.5 sm:gap-4 w-full min-w-0">
+                              <div className="flex flex-col min-w-0 w-full">
+                                <span className="text-[9px] sm:text-[10px] text-cyan-400 font-bold tracking-widest break-words">{details.tag}</span>
+                                <h4 className="text-xs sm:text-sm font-black text-white mt-1 uppercase break-words leading-snug">{details.title}</h4>
+                              </div>
+                              <span className={`text-[10px] sm:text-xs font-bold inline-block max-w-full break-words sm:whitespace-nowrap bg-white/5 border border-white/10 px-2.5 py-1 rounded-md text-glow-cyan shrink-0 ${details.accentColor}`}>
+                                {details.place}
                               </span>
-                            ))}
-                          </div>
-                        </motion.div>
-                      );
-                    })()}
-                  </AnimatePresence>
+                            </div>
+
+                            <p className="text-[11px] sm:text-xs text-slate-300 mt-2.5 leading-relaxed break-words w-full">{details.description}</p>
+                            
+                            <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 mt-3.5 pt-3 border-t border-white/5 w-full">
+                              <span className="text-[9px] text-slate-500 font-bold mr-1">SKILLS DEMONSTRATED:</span>
+                              {details.skills.map((s, idx) => (
+                                <span key={idx} className="text-[9px] sm:text-[10px] bg-slate-900 border border-white/10 px-2 py-0.5 rounded text-slate-300 break-words">
+                                  {s}
+                                </span>
+                              ))}
+                            </div>
+                          </motion.div>
+                        );
+                      })()}
+                    </AnimatePresence>
+                  </div>
                 </div>
               </motion.div>
             )}
