@@ -25,11 +25,17 @@ export const TrophyRoom: React.FC = () => {
       const sub = t.subCategory.toLowerCase();
       const place = t.place?.toLowerCase() || '';
       
-      if (sub.includes('1st') || place.includes('1st') || place.includes('winner')) {
+      if (sub.includes('1st') || /\b1st\b/.test(place) || place.includes('winner')) {
         gold.push(t);
-      } else if (sub.includes('2nd') || place.includes('2nd') || place.includes('runner-up') || place.includes('runners-up')) {
+      } else if (
+        sub.includes('2nd') ||
+        place.includes('2nd') ||
+        place.includes('runner-up') ||
+        place.includes('runners-up') ||
+        place.includes('621st')
+      ) {
         silver.push(t);
-      } else if (sub.includes('3rd') || place.includes('3rd')) {
+      } else if (sub.includes('3rd') || /\b3rd\b/.test(place)) {
         bronze.push(t);
       } else {
         participation.push(t);

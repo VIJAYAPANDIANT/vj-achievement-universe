@@ -1857,18 +1857,6 @@ export const achievementsData: Achievement[] = [
     place: "Participation"
   },
   {
-    id: "competition-codeflow-front-web-developer-quiz",
-    title: "Front Web Developer Quiz",
-    issuer: "Codeflow Community",
-    category: "Competitions",
-    subCategory: "Tech Quizzes",
-    issueDate: "2026-07-25",
-    skills: ["Front-End Development", "Web Development", "HTML/CSS", "JavaScript"],
-    description: "Achieved recognition as the Winner of the Front Web Developer Quiz organized by Codeflow Community.",
-    image: "/certificates/unstop_codeflow_front_web_dev_quiz.png",
-    place: "Winner"
-  },
-  {
     id: "competition-unstop-quiz-galaxy-aptitude-reasoning",
     title: "Aptitude & Reasoning Quiz",
     issuer: "Quiz Galaxy",
