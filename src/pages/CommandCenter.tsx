@@ -803,31 +803,34 @@ export const CommandCenter: React.FC = () => {
                     </p>
 
                     {/* Skill Categories list */}
+                    <h4 className="text-[11px] text-white font-bold uppercase tracking-wider mb-2 flex items-center gap-1.5">
+                      <span>🛠️ Tech Stack</span>
+                    </h4>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mt-2">
                       {[
                         {
-                          title: '🚀 Programming Languages',
+                          title: '🔥 Programming Languages',
                           skills: ['Java', 'Python', 'JavaScript', 'TypeScript', 'SQL', 'C']
                         },
                         {
-                          title: '🌐 Web Development & Backend',
-                          skills: ['HTML', 'CSS', 'Bootstrap', 'TailwindCSS', 'React', 'Next.js', 'Node.js', 'Express.js', 'Spring Boot']
+                          title: '🌐 Backend & Frameworks',
+                          skills: ['React', 'Node.js', 'Express.js', 'Spring Boot', 'Next.js', 'Flask']
                         },
                         {
-                          title: '🗄️ Database & Concepts',
-                          skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Prisma', 'DBMS']
+                          title: '🗄️ Database & Data',
+                          skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Redis', 'SQLite']
                         },
                         {
-                          title: '🎨 UI / UX',
-                          skills: ['Figma', 'WordPress', 'Canva']
+                          title: '🤖 AI & ML Stack',
+                          skills: ['NumPy', 'Pandas', 'Matplotlib', 'Seaborn', 'Gemini API']
                         },
                         {
-                          title: '🤖 AI & Machine Learning',
-                          skills: ['NumPy', 'Pandas', 'Matplotlib', 'LLMs', 'TensorFlow']
+                          title: '☁️ Cloud & DevOps',
+                          skills: ['Docker', 'GitHub Actions', 'AWS', 'Firebase', 'Supabase', 'Vercel']
                         },
                         {
-                          title: '🛠 Tools & Technologies',
-                          skills: ['Git', 'GitHub', 'GitLab', 'VS Code', 'Eclipse', 'IntelliJ IDEA', 'Excel']
+                          title: '🧰 Developer Tools',
+                          skills: ['Git', 'GitHub', 'VS Code', 'IntelliJ IDEA', 'Maven', 'Postman', 'Figma']
                         }
                       ].map((cat, idx) => (
                         <div key={idx} className="flex flex-col gap-2 p-3 rounded-xl border border-white/5 bg-slate-950/45">
