@@ -161,7 +161,7 @@ The navigation bridge connects across seven dedicated telemetry subsystems:
 c:/Certificate/
 ├── public/
 │   ├── certificates/            # High-resolution original scans & credential proofs
-│   ├── avatar.png               # Operator holographic portrait
+│   ├── avatar.jpg               # Operator holographic portrait
 │   ├── favicon.svg              # Futuristic vector badge icon
 │   └── icons.svg                # Vector symbol definitions
 ├── src/
