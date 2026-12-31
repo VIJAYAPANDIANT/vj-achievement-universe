@@ -2650,6 +2650,19 @@ export const achievementsData: Achievement[] = [
   },
   // ─── BADGES ────────────────────────────────────────────────────────────────
   {
+    id: "badge-leetcode-december-2026",
+    title: "December Daily Badge 2026",
+    issuer: "LeetCode",
+    category: "Badges",
+    subCategory: "Daily Medals",
+    issueDate: "2026-12-31",
+    skills: ["Daily Problem Solving", "Algorithms", "Consistency", "Data Structures"],
+    description: "Earned by completing the December LeetCode Daily Coding Challenge series for December 2026.",
+    image: "/certificates/leetcode_december_badge_2026.png",
+    rarity: "rare",
+    badgeIcon: "gold_star"
+  },
+  {
     id: "badge-leetcode-november-2026",
     title: "November Daily Badge 2026",
     issuer: "LeetCode",
